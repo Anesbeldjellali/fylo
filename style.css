@@ -1,0 +1,146 @@
+*{margin: 0; padding: 0; box-sizing: border-box;}
+body{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    text-align: center; color: hsl(0, 0%, 100%); font-size: 14px; overflow-x: hidden;
+}
+header{background: hsl(219, 30%, 18%);}
+.head{
+    display: flex; justify-content: space-between; 
+    align-items: center; padding: 30px 8%;
+}
+.head ul{display: flex;}
+.head img{width: 120px;}
+li{list-style: none; padding: 0 20px;}
+.head ul li:last-child{padding: 0 0 0 20px;}
+a{text-decoration: none; color: hsl(0, 0%, 74%);}
+a:hover{text-decoration: underline; color: #fff;}
+.main{
+    background: url(bg-curvy-desktop.svg) no-repeat;background-position: bottom;
+}
+.illustration{
+    background: url(illustration-intro.png) center center no-repeat; 
+    height: 500px; background-size: 500px; width: 50%; justify-self: center;
+}
+.desc{padding: 0 20%}
+h1{font-size: 40px;}
+.desc p{
+    font-size: 18px; padding: 0px 15%; margin: 20px 0;
+}
+button{
+    padding: 15px 65px; border: none; border-radius: 20px;
+    margin: 10px 0; letter-spacing: 1px; font-weight: 700;
+    background: linear-gradient(to right,hsl(176, 68%, 64%),hsl(198, 60%, 50%));
+    color: #fff; cursor: pointer; transition: all .5s ease;
+}
+button:hover{background: hsl(176, 100%, 73%);}
+main{
+    background: hsl(218, 28%, 13%); padding-bottom: 300px;
+}
+.icons{
+    display: grid; grid-template-columns: repeat(2,1fr); padding: 50px 110px;
+}
+.icons div{margin: 50px;}
+.icons div h5{font-size: 25px; margin: 15px 0}
+.icons div span{font-size: 16px;}
+.productive{
+    display: flex; justify-content: space-between;
+    align-items: center; padding: 30px 100px;
+}
+.intro{
+    background: url(illustration-stay-productive.png) center center no-repeat;
+    height: 615px; width: 100%; background-size: contain;
+}
+.prt{
+    text-align: start; padding-left: 50px;
+}
+.prt h3{font-size: 50px; margin-bottom: 30px;}
+.prt p{font-size: 16px; margin-bottom: 25px;}
+.prt a{
+    color: hsl(176, 68%, 64%); font-size: 18px; 
+    margin-top: 20px; text-decoration: none; padding-bottom: 5px;
+}
+.prt a:hover{border-bottom: 1px solid #fff; color: #fff;}
+.clients{
+    padding: 50px 100px; display: grid;
+    grid-template-columns: repeat(3, 1fr); gap: 40px;
+}
+.clients .client-one,
+.clients .client-two,
+.clients .client-three{
+    background: hsl(219, 30%, 18%);
+    padding: 30px; text-align: start;
+}
+.clients p{margin-bottom: 20px;}
+.flex{display: flex; align-items: center;}
+.flex img{
+    width: 40px; border-radius: 50%; margin-right: 15px;
+}
+h6, .flex span{font-size: 12px;}
+footer{
+    background: hsl(216, 53%, 9%); 
+    display: block; position: relative;
+    padding: 200px 100px  100px;
+}
+.acces{
+    background: hsl(217, 28%, 15%); width: 65%;
+    justify-self: center; padding: 30px 50px;
+    position: absolute; top: -128px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 8);
+}
+h2{font-size: 32px; letter-spacing: 1px; margin-bottom: 20px;}
+.acces p{
+    font-size: 14px; margin-bottom: 20px;  padding: 0 70px;
+}
+input{
+    width: 60%; display: inline-block;
+    height: 45px; border-radius: 20px; outline: none;
+    border: 0; padding: 0 20px; margin: 0 30px;
+}
+.acces button{padding: 14px 40px;}
+footer .logo{display: block; margin-bottom: 30px;}
+.info{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); gap: 80px;
+}
+.location{
+    display: flex; gap: 12px; text-align: start;
+}
+.location img{width: 20px; height: 20px;}
+.info .uls{display: flex; justify-content: space-between;}
+.uls li{padding-bottom: 20px;}
+.call li{margin-bottom: 15px; text-align: start;}
+.call img{margin-right: 15px;}
+
+@media (max-width : 768px){
+    .head img{width: 80px;}
+    li{list-style: none; padding: 0 10px;}
+    .main{
+        background: url(bg-curvy-mobile.svg) center/contain no-repeat;
+        background-position: bottom;
+    }
+    .illustration{
+        background-repeat: no-repeat;
+        background-size: 400px; margin: 0; height: 350px;
+    }
+    .desc {padding: 0 10%;}
+    h1{font-size: 30px;}
+    .desc p {
+        font-size: 16px; padding: 0px 8%;
+    }
+    .icons,.clients,.info{
+        grid-template-columns: repeat(1, 1fr); padding: 50px 0;
+    }
+    .productive{flex-direction: column; padding: 0;}
+    .intro{height: 300px;margin-bottom: 50px;}
+    .prt{padding: 0 30px;}
+    .prt h3{font-size: 22px;}
+    .prt p,.prt a{font-size: 14px;}
+    .clients{padding-top: 180px;}
+    .clients div{width: 70%; justify-self: center;}
+    footer{padding: 250px 50px 50px 50px; text-align: start;}
+    .acces{width: 90%; padding: 30px 20px; top: -150px;}
+    .acces p{padding: 0;}
+    .acces .flex,.uls{flex-direction: column;}
+    .acces input,.acces button{width: 100%; margin: 10px 0;}
+    .info{gap: 40px 0;}
+}
